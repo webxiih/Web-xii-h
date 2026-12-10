@@ -86,3 +86,28 @@ body:before{
   backdrop-filter:blur(18px);
   -webkit-backdrop-filter:blur(18px);
 }
+
+
+/* Mobile performance: preserve the look, reduce GPU-heavy effects */
+html{scroll-behavior:auto}
+body{background-attachment:scroll !important}
+body:before{position:absolute !important;inset:0 0 auto;height:100%;z-index:0;opacity:.10 !important}
+.topbar,.card,.table-wrap,.student{
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+}
+.card,.table-wrap,.student{
+  background:rgba(255,255,255,.94) !important;
+  box-shadow:0 7px 20px rgba(52,76,145,.055) !important;
+}
+.topbar{background:rgba(250,252,255,.97) !important}
+@media(max-width:700px){
+  .hero{padding:34px 0 26px}
+  .hero-panel{box-shadow:0 10px 26px rgba(38,58,110,.12)}
+  .section{padding:22px 0 34px}
+  .grid{gap:12px}
+  .card{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto !important;transition:none !important;animation:none !important}
+}
