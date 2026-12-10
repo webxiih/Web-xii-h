@@ -57,3 +57,32 @@ body:before{
   opacity:.24;
 }
 body>*{position:relative;z-index:1}
+
+
+/* Premium soft aurora background for XII-H */
+html{background:#eaf0ff}
+body{
+  background:#edf2ff !important;
+  background-image:
+    radial-gradient(ellipse 78% 48% at 8% 5%,rgba(91,130,255,.28) 0%,rgba(91,130,255,0) 72%),
+    radial-gradient(ellipse 65% 52% at 100% 22%,rgba(174,139,255,.24) 0%,rgba(174,139,255,0) 70%),
+    radial-gradient(ellipse 70% 55% at 50% 100%,rgba(92,190,219,.22) 0%,rgba(92,190,219,0) 72%),
+    linear-gradient(135deg,#eaf0ff 0%,#f4f0ff 48%,#e8f5ff 100%) !important;
+  background-attachment:fixed !important;
+}
+body:before{
+  opacity:.18 !important;
+  background-size:26px 26px !important;
+}
+.card,.table-wrap,.student{
+  background:rgba(255,255,255,.82) !important;
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,.9) !important;
+  box-shadow:0 14px 38px rgba(52,76,145,.09) !important;
+}
+.topbar{
+  background:rgba(250,252,255,.84) !important;
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+}
