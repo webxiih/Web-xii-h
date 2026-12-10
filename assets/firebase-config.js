@@ -1,11 +1,11 @@
-// Isi dari Firebase Console > Project settings > Your apps > SDK setup and configuration.
+// Konfigurasi aplikasi Web Firebase untuk website XII-H.
 export const firebaseConfig = {
-  apiKey: "ISI_API_KEY",
-  authDomain: "ISI_PROJECT_ID.firebaseapp.com",
-  projectId: "ISI_PROJECT_ID",
-  storageBucket: "ISI_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "ISI_SENDER_ID",
-  appId: "ISI_APP_ID"
+  apiKey: "AIzaSyA4PvK13-072Cnjbj6F_JRN4bL6gt9ogTE",
+  authDomain: "web-xii-h.firebaseapp.com",
+  projectId: "web-xii-h",
+  storageBucket: "web-xii-h.firebasestorage.app",
+  messagingSenderId: "365628336257",
+  appId: "1:365628336257:web:e9181e35328200e5e44580"
 };
 // Isi UID akun admin utama setelah akun dibuat di Firebase Authentication.
 export const ADMIN_UID = "ISI_UID_ADMIN";
