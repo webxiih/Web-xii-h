@@ -56,40 +56,40 @@ export const students = [
     "number": 14
   },
   {
-    "name": "Muhammad Raffi Maulana",
-    "number": 23
-  },
-  {
     "name": "Muhammad Raihan Fikri",
-    "number": 16
+    "number": 15
   },
   {
     "name": "Mahmudah",
-    "number": 17
+    "number": 16
   },
   {
     "name": "Muhammad Faqih Al Ansyari",
-    "number": 18
+    "number": 17
   },
   {
     "name": "Muhammad Fatih Salim",
-    "number": 19
+    "number": 18
   },
   {
     "name": "Muhammad Hanif Arrayan",
-    "number": 20
+    "number": 19
   },
   {
     "name": "Muhammad Ilmi",
-    "number": 21
+    "number": 20
   },
   {
     "name": "Muhammad Luthfi",
-    "number": 22
+    "number": 21
   },
   {
     "name": "Muhammad Nafis",
     "number": 22
+  },
+  {
+    "name": "Muhammad Raffi Maulana",
+    "number": 23
   },
   {
     "name": "Muhammad Ridha",
