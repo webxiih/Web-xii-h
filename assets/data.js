@@ -57,7 +57,7 @@ export const students = [
   },
   {
     "name": "Muhammad Raffi Maulana",
-    "number": 15
+    "number": 23
   },
   {
     "name": "Muhammad Raihan Fikri",
@@ -89,7 +89,7 @@ export const students = [
   },
   {
     "name": "Muhammad Nafis",
-    "number": 23
+    "number": 22
   },
   {
     "name": "Muhammad Ridha",
