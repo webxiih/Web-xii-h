@@ -7,6 +7,6 @@ export const firebaseConfig = {
   messagingSenderId: "365628336257",
   appId: "1:365628336257:web:e9181e35328200e5e44580"
 };
-// Isi UID akun admin utama setelah akun dibuat di Firebase Authentication.
-export const ADMIN_UID = "ISI_UID_ADMIN";
+// UID admin utama dari Firebase Authentication.
+export const ADMIN_UID = "QP3WDPtUcrSDX3DV2rVCdRS0GK53";
 export const firebaseReady = Object.values(firebaseConfig).every(v => v && !String(v).startsWith("ISI_")) && !ADMIN_UID.startsWith("ISI_");
