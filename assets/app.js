@@ -1,4 +1,4 @@
-import { students, defaultSchedule } from './data.js';
+import { students, defaultSchedule } from './data.js?v=20261210-23';
 import { firebaseConfig, firebaseReady } from './firebase-config.js';
 let db=null;
 if(firebaseReady){try{const {initializeApp}=await import('https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js');const {getFirestore}=await import('https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js');const app=initializeApp(firebaseConfig);db=getFirestore(app);}catch(e){console.error(e)}}
