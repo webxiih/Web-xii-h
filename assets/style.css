@@ -39,3 +39,21 @@ body:before{
   .card,.student,.feature-card{transition:transform .22s ease,box-shadow .22s ease}
   .feature-card:hover,.student:hover{transform:translateY(-3px);box-shadow:0 20px 46px rgba(47,66,125,.12)}
 }
+
+
+/* Stronger visible page background */
+html{background:#e9efff}
+body{
+  background-color:#e9efff !important;
+  background-image:
+    radial-gradient(ellipse at 0% 12%,rgba(91,126,255,.30) 0,transparent 38%),
+    radial-gradient(ellipse at 100% 32%,rgba(161,126,255,.25) 0,transparent 36%),
+    radial-gradient(ellipse at 48% 100%,rgba(76,183,218,.22) 0,transparent 42%),
+    linear-gradient(145deg,#e9efff 0%,#f1edff 52%,#e4f2ff 100%) !important;
+  background-attachment:fixed;
+}
+body:before{
+  z-index:0;
+  opacity:.24;
+}
+body>*{position:relative;z-index:1}
