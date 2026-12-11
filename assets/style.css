@@ -115,12 +115,13 @@ body:before{position:absolute !important;inset:0 0 auto;height:100%;z-index:0;op
 
 /* Clean professional static background */
 html{
-  background:#f3f6fb !important;
+  background:var(--bg,#f3f6fb) !important;
   scroll-behavior:auto !important;
 }
 body{
-  background:#f3f6fb !important;
-  background-image:linear-gradient(180deg,#f7f9fd 0%,#eef2f8 100%) !important;
+  background:var(--bg,#f3f6fb) !important;
+  background-image:none !important;
+  background-color:var(--bg,#f3f6fb) !important;
   background-attachment:scroll !important;
 }
 body:before{display:none !important}
