@@ -138,3 +138,21 @@ body:before{display:none !important}
   box-shadow:0 5px 18px rgba(31,48,82,.045) !important;
 }
 .hero-panel{box-shadow:0 12px 28px rgba(31,48,82,.12) !important}
+
+
+/* Admin menu: show every tab without horizontal scrolling on phones */
+@media(max-width:700px){
+  .admin-side{
+    display:flex;
+    flex-wrap:wrap;
+    overflow:visible;
+    gap:7px;
+  }
+  .admin-side button{
+    flex:1 1 calc(50% - 7px);
+    width:auto;
+    white-space:normal;
+    text-align:center;
+    margin:0;
+  }
+}
